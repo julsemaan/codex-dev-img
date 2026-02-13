@@ -24,3 +24,4 @@ RUN npm i -g @openai/codex
 ENTRYPOINT ["codex", "--dangerously-bypass-approvals-and-sandbox"]
 ```
 
+Reference implementation: [`codex-unleashed-safely.sh`](https://github.com/julsemaan/profile/blob/master/profile/codex-unleashed-safely.sh)
